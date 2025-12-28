@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PHILIPPINE FLEET</title>
+
+<style>
+:root {
+    --primary: #20265E;
+    --secondary: #6A7BFF;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: var(--white);
+    color: var(--primary);
+}
+
+/* NAVBAR */
+.navbar {
+    background: var(--primary);
+    padding: 15px 40px;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--white);
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* HERO */
+.hero {
+    background: linear-gradient(135deg, #20265E, #6A7BFF);
+    color: white;
+    padding: 120px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.cta-button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 15px 40px;
+    background: white;
+    color: #20265E;
+    font-weight: bold;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.cta-button:hover {
+    background: #6A7BFF;
+    color: white;
+}
+
+/* SECTION */
+.section {
+    padding: 80px 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 50px;
+    color: var(--primary);
+}
+
+/* FLEET DIVISIONS */
+.fleet-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.fleet-card {
+    background: #f6f7ff;
+    border-left: 6px solid var(--secondary);
+    padding: 25px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.fleet-card:hover {
+    transform: translateY(-5px);
+}
+
+.fleet-card h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.fleet-card p {
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+/* FOOTER */
+footer {
+    background: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 60px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="#home" class="logo">PHILIPPINE FLEET</a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#units">Units</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <h1>PHILIPPINE FLEET</h1>
+    <p>
+        The Philippine Fleet is the primary naval force of the Philippine Navy responsible for 
+        surface, amphibious, air, and support operations. It ensures maritime security, 
+        territorial defense, and operational readiness in support of national defense.
+    </p>
+
+    <a href="https://discord.gg/WaxS5aftYx" target="_blank" class="cta-button">
+        GO TO SERVER
+    </a>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+    <h2 class="section-title">About the Philippine Fleet</h2>
+    <p style="text-align:center; max-width:900px; margin:auto; line-height:1.7;">
+        The Philippine Fleet operates major naval units of the Philippine Navy and serves as the 
+        backbone of maritime operations. It conducts naval warfare, sealift, amphibious operations, 
+        logistics support, and training to maintain a credible and modern naval force capable of 
+        protecting the nation’s maritime interests.
+    </p>
+</section>
+
+<!-- UNITS -->
+<section id="units" class="section">
+    <h2 class="section-title">Fleet Major Units & Commands</h2>
+
+    <div class="fleet-grid">
+
+        <div class="fleet-card">
+    <img src="https://i.ibb.co/TxWJQwkR/1763783476384.png" class="unit-logo" alt="OCF Logo">
+    <h3>Offshore Combat Force (OCF)</h3>
+    <p>
+        Responsible for major surface combat operations, including frigates, corvettes,
+        and offshore patrol vessels. The OCF conducts maritime defense, patrols,
+        and naval combat missions.
+    </p>
+</div>
+
+        <div class="fleet-card">
+    <img src="https://i.ibb.co/JWfQZTsN/1763783463335.png" class="unit-logo" alt="NAWF Logo">
+    <h3>Naval Air Warfare Force (NAWF)</h3>
+    <p>
+        Provides aerial surveillance, reconnaissance, transport, and maritime patrol
+        capabilities to support fleet operations and national security missions.
+    </p>
+</div>
+
+        <div class="fleet-card">
+    <img src="https://i.ibb.co/DHFD6qM8/1763783384257.png" class="unit-logo" alt="LCF Logo">
+    <h3>Littoral Combat Force (LCF)</h3>
+    <p>
+        Conducts coastal and near-shore operations, fast attack missions,
+        maritime security patrols, and protection of territorial waters.
+    </p>
+</div>
+
+        <div class="fleet-card">
+    <img src="https://i.ibb.co/39rZBmc7/1766644755386.png" class="unit-logo" alt="FSG Logo">
+    <h3>Fleet Support Group (FSG)</h3>
+    <p>
+        Provides logistics, maintenance, repair, supply, and sustainment support
+        to ensure continuous operational readiness of fleet units.
+    </p>
+</div>
+
+        <div class="fleet-card">
+    <img src="https://i.ibb.co/qMrXMgpW/1763783394850.png" class="unit-logo" alt="SAG Logo">
+    <h3>Sealift Amphibious Group (SAG)</h3>
+    <p>
+        Responsible for amphibious operations, troop and equipment transport,
+        disaster response, and humanitarian assistance missions.
+    </p>
+</div>
+
+     <div class="fleet-card">
+    <img src="https://i.ibb.co/fzpsF58n/1766644746461.png" class="unit-logo" alt="FTDC Logo">
+    <h3>Fleet Training and Doctrine Command (FTDC)</h3>
+    <p>
+        Develops naval doctrines, conducts training programs, and ensures operational
+        readiness through standardized instruction, evaluation, and doctrine development.
+    </p>
+</div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© Philippine Fleet | Philippine Navy</p>
+</footer>
+
+</body>
+</html>
